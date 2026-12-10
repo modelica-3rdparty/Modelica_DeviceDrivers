@@ -1,4 +1,4 @@
-﻿within Modelica_DeviceDrivers.ClockedBlocks;
+within Modelica_DeviceDrivers.ClockedBlocks;
 package Communication
   extends Modelica.Icons.Package;
   model SharedMemoryRead "A block for reading data from a shared memory buffer"

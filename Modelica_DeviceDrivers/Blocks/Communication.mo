@@ -1,4 +1,4 @@
-﻿within Modelica_DeviceDrivers.Blocks;
+within Modelica_DeviceDrivers.Blocks;
 package Communication "Blocks for communication devices such as network, CAN, shared memory, etc."
     extends Modelica.Icons.Package;
   block SharedMemoryRead
