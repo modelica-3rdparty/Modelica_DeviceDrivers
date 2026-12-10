@@ -1,4 +1,4 @@
-﻿within Modelica_DeviceDrivers.EmbeddedTargets.AVR.Examples.SBHS;
+within Modelica_DeviceDrivers.EmbeddedTargets.AVR.Examples.SBHS;
 model Board "Base SBHS board"
   extends Modelica.Blocks.Icons.Block;
   import Modelica_DeviceDrivers.EmbeddedTargets.AVR;

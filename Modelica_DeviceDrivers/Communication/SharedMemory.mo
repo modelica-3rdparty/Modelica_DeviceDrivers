@@ -1,4 +1,4 @@
-﻿within Modelica_DeviceDrivers.Communication;
+within Modelica_DeviceDrivers.Communication;
 class SharedMemory
   "A driver for shared memory access for inter-process communication."
 extends ExternalObject;

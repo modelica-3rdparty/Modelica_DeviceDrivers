@@ -1,4 +1,4 @@
-﻿within Modelica_DeviceDrivers.EmbeddedTargets.AVR.Examples.SBHS;
+within Modelica_DeviceDrivers.EmbeddedTargets.AVR.Examples.SBHS;
 model Controller
   extends Modelica.Blocks.Icons.Block;
   Modelica.Blocks.Interfaces.RealInput degC(final unit="degC") annotation(Placement(visible = true, transformation(origin = {-120, 48}, extent = {{-20, -20}, {20, 20}}, rotation = 0), iconTransformation(origin = {-120, 50}, extent = {{-20, -20}, {20, 20}}, rotation = 0)));
