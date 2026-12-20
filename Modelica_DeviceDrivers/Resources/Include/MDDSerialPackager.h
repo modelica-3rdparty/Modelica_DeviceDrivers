@@ -42,9 +42,7 @@ typedef struct {
 /* A NULL external object -- should not happen, but provides better
  * error-messages if a Modelica tool does not run the constructor. */
 static SerialPackager* MDD_serialPackager(void* p_package) {
-    if (p_package == NULL) {
-        ModelicaError("MDDSerialPackager.h: the SerialPackager external object is NULL\n");
-    }
+    assert(p_package != NULL);
     return (SerialPackager*) p_package;
 }
 
